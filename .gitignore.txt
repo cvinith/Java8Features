@@ -1,0 +1,11 @@
+/bin/
+/target/
+/out/
+
+*.class
+*.log
+
+# Eclipse
+/.classpath
+/.project
+/.settings/
